@@ -12,4 +12,5 @@ Follow Configuring the EPCS64 in AS Mode to save to flash so it remains after re
     - Select SOF Data
     - Select Add File and add your .sof file
     - Select Generate
+- Set SW19 to PROG
 - Upload .pof file using AS mode
